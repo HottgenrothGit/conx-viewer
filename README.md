@@ -42,9 +42,12 @@ npm run start-open
 MIT License
 
 ---
+### Funding
+
+![Finanziert von der Europäischen Union – NextGenerationEU](https://raw.githubusercontent.com/project-construct-x/.github/main/resources/BMWE2025_NextGenEU_gef_en_RGB.png)
 
 ### Acknowledgements
 
-Based on the project [web-ifc-three](https://github.com/ThatOpen/web-ifc-three)
+Based on the project [web-ifc-three](https://github.com/ThatOpen/web-ifc-three)  
 
 ---
