@@ -39,12 +39,16 @@ npm run start-open
 ---
 ### License
 
-MIT License
+This project is licensed under the MIT License.
+
+The funding logo displayed in this README is excluded from the MIT License.
 
 ---
 ### Funding
 
 ![Finanziert von der Europäischen Union – NextGenerationEU](https://raw.githubusercontent.com/project-construct-x/.github/main/resources/BMWE2025_NextGenEU_gef_en_RGB.png)
+
+The funding logo remains the property of its respective rights holders. Its use is subject to applicable trademark, copyright, and funding acknowledgement requirements.
 
 ### Acknowledgements
 
